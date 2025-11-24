@@ -55,6 +55,14 @@
       "type": "output",
       "createdAt": "2025-11-24T19:07:44.403Z",
       "id": 7
+    },
+    {
+      "description": "Gaining",
+      "price": 50000,
+      "category": "test",
+      "type": "input",
+      "createdAt": "2025-11-24T19:13:48.668Z",
+      "id": 8
     }
   ]
 }
