@@ -47,6 +47,14 @@
       "type": "output",
       "createdAt": "2025-11-24T18:10:50.299Z",
       "id": 6
+    },
+    {
+      "description": "Waste",
+      "price": 40000,
+      "category": "test",
+      "type": "output",
+      "createdAt": "2025-11-24T19:07:44.403Z",
+      "id": 7
     }
   ]
 }
