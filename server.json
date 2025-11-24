@@ -63,6 +63,22 @@
       "type": "input",
       "createdAt": "2025-11-24T19:13:48.668Z",
       "id": 8
+    },
+    {
+      "description": "Salary",
+      "price": 15000,
+      "category": "wage",
+      "type": "input",
+      "createdAt": "2025-11-24T19:30:22.417Z",
+      "id": 9
+    },
+    {
+      "description": "Expense",
+      "price": 200,
+      "category": "meal",
+      "type": "output",
+      "createdAt": "2025-11-24T19:31:23.728Z",
+      "id": 10
     }
   ]
 }

@@ -67,9 +67,9 @@ export function TransactionsProvider({ children }: TransactionsProviderProps) {
     )
 
     useEffect(() => {            
+        // eslint-disable-next-line react-hooks/set-state-in-effect
         fetchTransactions()
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [])
+    }, [fetchTransactions])
 
     return (
         <TransactionsContext.Provider value={{ 
