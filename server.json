@@ -1,36 +1,52 @@
 {
-    "transactions": [
-        {
-            "id": 1,
-            "description": "Website development",
-            "type": "input",
-            "category": "sale",
-            "price": 20000,
-            "createdAt": "2022-07-30T19:36:44.505Z"
-        },
-        {
-            "id": 2,
-            "description": "Hamburger",
-            "type": "output",
-            "category": "meal",
-            "price": 20,
-            "createdAt": "2022-07-31T18:02:35.173Z"
-        },
-        {
-            "id": 3,
-            "description": "Stocks",
-            "type": "input",
-            "category": "rewards",
-            "price": 1800,
-            "createdAt": "2022-07-31T18:02:35.173Z"
-        },
-        {
-            "id": 4,
-            "description": "Marriage",
-            "type": "output",
-            "category": "life",
-            "price": 1250,
-            "createdAt": "2022-07-31T18:02:35.173Z"
-        }
-    ]
+  "transactions": [
+    {
+      "id": 1,
+      "description": "Website development",
+      "type": "input",
+      "category": "sale",
+      "price": 20000,
+      "createdAt": "2022-07-30T19:36:44.505Z"
+    },
+    {
+      "id": 2,
+      "description": "Hamburger",
+      "type": "output",
+      "category": "meal",
+      "price": 20,
+      "createdAt": "2022-07-31T18:02:35.173Z"
+    },
+    {
+      "id": 3,
+      "description": "Stocks",
+      "type": "input",
+      "category": "rewards",
+      "price": 1800,
+      "createdAt": "2022-07-31T18:02:35.173Z"
+    },
+    {
+      "id": 4,
+      "description": "Marriage",
+      "type": "output",
+      "category": "life",
+      "price": 1250,
+      "createdAt": "2022-07-31T18:02:35.173Z"
+    },
+    {
+      "description": "Freelance",
+      "price": 10000,
+      "category": "work",
+      "type": "input",
+      "createdAt": "2025-11-24T17:54:03.918Z",
+      "id": 5
+    },
+    {
+      "description": "Dinner",
+      "price": 34,
+      "category": "meal",
+      "type": "output",
+      "createdAt": "2025-11-24T18:10:50.299Z",
+      "id": 6
+    }
+  ]
 }
