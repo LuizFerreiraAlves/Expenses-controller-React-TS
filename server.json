@@ -15,6 +15,22 @@
             "category": "meal",
             "price": 20,
             "createdAt": "2022-07-31T18:02:35.173Z"
+        },
+        {
+            "id": 3,
+            "description": "Stocks",
+            "type": "input",
+            "category": "rewards",
+            "price": 1800,
+            "createdAt": "2022-07-31T18:02:35.173Z"
+        },
+        {
+            "id": 4,
+            "description": "Marriage",
+            "type": "output",
+            "category": "life",
+            "price": 1250,
+            "createdAt": "2022-07-31T18:02:35.173Z"
         }
     ]
 }

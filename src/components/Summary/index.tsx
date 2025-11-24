@@ -1,7 +1,11 @@
 import { SummaryCard, SummaryContainer } from './styles'
 import { ArrowCircleDown, ArrowCircleUp, CurrencyDollar } from 'phosphor-react'
+import { priceFormatter } from '../../utils/formatter'
+import { useSummary } from '../../hooks/useSummary'
 
 export function Summary() {
+    const summary = useSummary()
+
     return (
         <SummaryContainer>
             <SummaryCard>
@@ -10,7 +14,7 @@ export function Summary() {
                     <ArrowCircleUp size={32} color="#00B37E" />
                 </header>
 
-                <strong>$ 17.400,00</strong>
+                <strong>{priceFormatter.format(summary.input)}</strong>
             </SummaryCard>
 
             <SummaryCard>
@@ -19,7 +23,7 @@ export function Summary() {
                     <ArrowCircleDown size={32} color="#F75A68" />
                 </header>
 
-                <strong>$ 17.400,00</strong>
+                <strong>{priceFormatter.format(summary.output)}</strong>
             </SummaryCard>
 
             <SummaryCard variant='green'>
@@ -28,7 +32,7 @@ export function Summary() {
                     <CurrencyDollar size={32} color="#FFF" />
                 </header>
 
-                <strong>$ 17.400,00</strong>
+                <strong>{priceFormatter.format(summary.total)}</strong>
             </SummaryCard>
         </SummaryContainer>
     )
