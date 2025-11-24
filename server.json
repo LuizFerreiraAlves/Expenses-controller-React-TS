@@ -1,0 +1,20 @@
+{
+    "transactions": [
+        {
+            "id": 1,
+            "description": "Website development",
+            "type": "input",
+            "category": "sale",
+            "price": 20000,
+            "createdAt": "2022-07-30T19:36:44.505Z"
+        },
+        {
+            "id": 2,
+            "description": "Hamburger",
+            "type": "output",
+            "category": "meal",
+            "price": 20,
+            "createdAt": "2022-07-31T18:02:35.173Z"
+        }
+    ]
+}
