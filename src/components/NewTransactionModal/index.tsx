@@ -1,4 +1,5 @@
 import * as Dialog from '@radix-ui/react-dialog'
+
 import { CloseButton, Content, Overlay, TransactionType, TransactionTypeButton } from './styles'
 import { ArrowCircleDown, ArrowCircleUp, X } from 'phosphor-react'
 
@@ -20,12 +21,12 @@ export function NewTransactionModal() {
                     <input type="text" placeholder="Category" required />
 
                     <TransactionType>
-                        <TransactionTypeButton variant='input'>
+                        <TransactionTypeButton variant='input' value='input'>
                             <ArrowCircleUp size={24} />
                             Input
                         </TransactionTypeButton>
 
-                        <TransactionTypeButton variant='output'>
+                        <TransactionTypeButton variant='output' value='output'>
                             <ArrowCircleDown size={24} />
                             Output
                         </TransactionTypeButton>
