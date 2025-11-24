@@ -10,7 +10,7 @@ export function Summary() {
                     <ArrowCircleUp size={32} color="#00B37E" />
                 </header>
 
-                <strong>U$ 17.400,00</strong>
+                <strong>$ 17.400,00</strong>
             </SummaryCard>
 
             <SummaryCard>
@@ -19,7 +19,7 @@ export function Summary() {
                     <ArrowCircleDown size={32} color="#F75A68" />
                 </header>
 
-                <strong>U$ 17.400,00</strong>
+                <strong>$ 17.400,00</strong>
             </SummaryCard>
 
             <SummaryCard variant='green'>
@@ -28,7 +28,7 @@ export function Summary() {
                     <CurrencyDollar size={32} color="#FFF" />
                 </header>
 
-                <strong>U$ 17.400,00</strong>
+                <strong>$ 17.400,00</strong>
             </SummaryCard>
         </SummaryContainer>
     )
